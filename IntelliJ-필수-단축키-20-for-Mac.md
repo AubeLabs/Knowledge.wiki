@@ -91,3 +91,7 @@ CMD + ] : 앞으로 이동
 윈도우 분할해서 사용중일때
 
 (단축키 없음) Move to Opposite Group 현재 열려있는 파일을 반대편 윈도우로 옮긴다.
+
+
+
+_출처: https://www.letmecompile.com/intellij-shortcut-keys-mac/_
